@@ -1,0 +1,1 @@
+Welcome to the Google Search Appliance Connector Manager project!
